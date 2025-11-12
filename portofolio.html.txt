@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portofolio - [Emri yt]</title>
+  <style>
+    body {
+      font-family: "Poppins", sans-serif;
+      margin: 0;
+      background-color: #111;
+      color: #f4f4f4;
+    }
+
+    header {
+      background-color: #e50914;
+      padding: 20px;
+      text-align: center;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 2em;
+    }
+
+    nav {
+      background-color: #1a1a1a;
+      text-align: center;
+      padding: 10px;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin: 0 15px;
+      font-weight: bold;
+    }
+
+    nav a:hover {
+      color: #e50914;
+    }
+
+    .section {
+      padding: 40px 20px;
+      max-width: 1000px;
+      margin: auto;
+    }
+
+    .projects {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+
+    .project {
+      background-color: #1c1c1c;
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 0 0 10px rgba(0, 0, 0, 0.4);
+      transition: transform 0.3s ease;
+    }
+
+    .project:hover {
+      transform: translateY(-5px);
+    }
+
+    .project img {
+      width: 100%;
+      height: 180px;
+      object-fit: cover;
+    }
+
+    .project h3 {
+      margin: 10px;
+    }
+
+    .project p {
+      margin: 0 10px 15px 10px;
+      font-size: 0.9em;
+      color: #ccc;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      background-color: #1a1a1a;
+      color: #aaa;
+      font-size: 0.9em;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>[Emri yt]</h1>
+    <p>Graphic & Brand Designer</p>
+  </header>
+
+  <nav>
+    <a href="#rrethmeje">Rreth Meje</a>
+    <a href="#projektet">Projektet</a>
+    <a href="#kontakti">Kontakti</a>
+  </nav>
+
+  <section class="section" id="rrethmeje">
+    <h2>Rreth Meje</h2>
+    <p>Përshëndetje! Unë jam [Emri yt], një dizajner grafik që krijon logo, identitete vizuale dhe dizajne kreative që frymëzojnë. Ky është një përmbledhje e disa prej punëve të mia të preferuara.</p>
+  </section>
+
+  <section class="section" id="projektet">
+    <h2>Projektet e mia</h2>
+    <div class="projects">
+      <div class="project">
+        <img src="logo1.jpg" alt="Logo 1" />
+        <h3>Logo Studio</h3>
+        <p>Identitet modern për një studio muzikore.</p>
+      </div>
+      <div class="project">
+        <img src="poster1.jpg" alt="Poster" />
+        <h3>Poster Event</h3>
+        <p>Dizajn dinamik për një koncert veror.</p>
+      </div>
+      <div class="project">
+        <img src="branding1.jpg" alt="Branding" />
+        <h3>Branding Minimalist</h3>
+        <p>Kombinim ngjyrash dhe fontesh për një markë elegante.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="kontakti">
+    <h2>Kontakti</h2>
+    <p>Email: <a href="mailto:emriyt@email.com" style="color:#e50914;">emriyt@email.com</a></p>
+    <p>Instagram: <a href="https://instagram.com/emriyt" style="color:#e50914;">@emriyt</a></p>
+  </section>
+
+  <footer>
+    &copy; 2025 [Emri yt]. Të gjitha të drejtat e rezervuara.
+  </footer>
+</body>
+</html>
